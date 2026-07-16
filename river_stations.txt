@@ -1,0 +1,5 @@
+Sungai Klang KL, Selangor, 48.3, Class IV (Polluted)
+Sungai Muar, Johor, 54.1, Class III (Moderately Polluted)
+Sungai Perak, Perak, 78.5, Class II (Slightly Polluted)
+Sungai Pahang, Pahang, 93.2, Class I (Clean)
+Sungai Sarawak, Sarawak, 30.5, Class V (Heavily Polluted)
